@@ -1,0 +1,98 @@
+{
+  "identity": {
+    "name": "Carl Ito M.",
+    "title": "Virtual Assistant • Data & BI Analyst • Automation Specialist • Dashboard Developer",
+    "location": "Apalit, Pampanga, Philippines (Remote-Ready)",
+    "experience": "3+ years",
+    "available": true,
+    "email": "carlitom262@gmail.com"
+  },
+  "summary": "Detail-oriented Virtual Assistant and Data professional with 3+ years of experience supporting business operations through data analysis, workflow automation, and dashboard development. Experienced across finance, SCADA/energy systems, and business intelligence, with hands-on proficiency in Power BI, Looker Studio, Google Apps Script, SQL, Python, KNIME, and SAP platforms.",
+  "skills": {
+    "languages": ["SQL", "Python", "Google Apps Script"],
+    "bi_tools": ["Power BI", "Looker Studio", "Looker", "Google Data Studio"],
+    "databases": ["Snowflake", "PostgreSQL", "SAP HANA S/4"],
+    "automation": ["Google Apps Script", "KNIME", "SharePoint Automation", "Power Automate", "N8N", "GHL"],
+    "enterprise": ["SAP Ariba", "SAP HANA S/4", "SharePoint", "Zabbix"],
+    "productivity": ["Microsoft Excel (Advanced)", "Google Workspace", "Microsoft 365", "Notion", "ClickUp", "Slack"],
+    "systems": ["Red Hat Linux", "Windows Server", "SCADA", "Wireshark", "PostgreSQL"]
+  },
+  "experience": [
+    {
+      "role": "Data Analyst — Innovation Product Group",
+      "company": "Asti Business Services Inc.",
+      "period": "February 2026 – Present",
+      "highlights": [
+        "Built Google Apps Script-powered web apps and automation tools, cutting repetitive manual tasks",
+        "Developed Power BI dashboards for real-time KPI monitoring",
+        "Optimized data processing pipelines across multiple source systems",
+        "Coordinated data integrations enforcing quality and consistency for client-facing deliverables"
+      ]
+    },
+    {
+      "role": "Accounting Assistant (Analyst)",
+      "company": "Asti Business Services Inc.",
+      "period": "February 2025 – February 2026",
+      "highlights": [
+        "Automated financial data workflows using KNIME, SAP Ariba, SAP HANA S/4, Excel, and Google Sheets",
+        "Built Looker Studio dashboards tracking invoice status, payment aging, and SLA compliance",
+        "Improved end-to-end reporting efficiency by over 80%"
+      ]
+    },
+    {
+      "role": "Data Analyst — Business Intelligence",
+      "company": "Asti Business Services Inc.",
+      "period": "October 2024 – February 2025",
+      "highlights": [
+        "Extracted, cleaned, and modeled data using Snowflake SQL, KNIME, and Python",
+        "Developed self-service Looker dashboards reducing ad-hoc data requests",
+        "Analyzed customer acquisition, churn, and campaign data for strategic planning"
+      ]
+    },
+    {
+      "role": "Technical Support Specialist",
+      "company": "NTA Energy Solutions Corporation",
+      "period": "February 2024 – September 2024",
+      "highlights": [
+        "Root-cause analysis on SCADA incidents using Wireshark and protocol analysis (DNP3, Modbus, IEC-61850)",
+        "Built SharePoint-based Support Ticket System and QA/QC Tracker from scratch"
+      ]
+    },
+    {
+      "role": "Cadet Engineer",
+      "company": "Ibiden Philippines",
+      "period": "July 2023 – January 2024",
+      "highlights": [
+        "Migrated data systems from Windows Server to Red Hat Linux with zero data loss",
+        "Deployed Zabbix (SNMP) real-time monitoring for proactive infrastructure detection"
+      ]
+    }
+  ],
+  "services": [
+    "Dashboard Development (Power BI, Looker Studio, Google Data Studio)",
+    "Data Analysis & KPI Reporting",
+    "Workflow Automation (Google Apps Script, KNIME, SharePoint)",
+    "ETL Pipeline Design & Data Cleaning",
+    "Financial Reporting & Variance Analysis",
+    "Process Documentation & SOP Creation",
+    "Virtual Assistant (Data, Operations, Technical)"
+  ],
+  "faqs": [
+    {
+      "q": "What tools do you specialize in?",
+      "a": "Power BI, Looker Studio, Google Apps Script, KNIME, SQL (Snowflake, PostgreSQL), Python, SAP Ariba, SAP HANA S/4, and SharePoint."
+    },
+    {
+      "q": "Are you available for remote work?",
+      "a": "Yes! Based in Apalit, Pampanga, Philippines — fully remote-ready and comfortable with async collaboration across time zones."
+    },
+    {
+      "q": "What industries have you worked in?",
+      "a": "Finance and accounting, business intelligence, energy/SCADA systems, and IT technical support."
+    },
+    {
+      "q": "How do I hire you?",
+      "a": "Use the Contact section on this page or email carlitom262@gmail.com. I typically respond within 24 hours."
+    }
+  ]
+}
